@@ -23,7 +23,7 @@ jobs:
       - name: go mod tidy
         run: go mod tidy -diff
       - name: lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
       - name: test
         run: go test -v -race -cover -coverprofile=coverage.txt ./... | tee -a test-results.txt
       - name: enforce 100% test coverage
